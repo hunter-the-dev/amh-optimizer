@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amh-optimizer"
+version = "1.0.0"
+description = "AMH: AdaGrad-Momentum Hybrid optimizer for robust training on small coresets"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "Saleh Abdillahi Saleh" },
+  { name = "Sri Advaita Varakavi" },
+  { name = "Umniya Bakari Maulid" },
+]
+keywords = ["optimizer", "pytorch", "adagrad", "momentum", "coreset", "data-scarcity"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Framework :: PyTorch",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["torch>=2.0", "torchvision>=0.15", "numpy>=1.23"]
+
+[project.optional-dependencies]
+experiments = ["pandas>=1.5", "matplotlib>=3.6", "medmnist>=3.0", "tqdm"]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.scripts]
+amh = "amh.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008"]

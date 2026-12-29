@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use AMH in your research, please cite the paper."
+title: "AMH: AdaGrad-Momentum Hybrid for Robust Training on Small Coresets"
+type: software
+authors:
+  - given-names: Saleh Abdillahi
+    family-names: Saleh
+  - given-names: Sri Advaita
+    family-names: Varakavi
+  - given-names: Umniya Bakari
+    family-names: Maulid
+version: 1.0.0
+license: MIT
+keywords:
+  - optimization
+  - adaptive optimizers
+  - coresets
+  - data scarcity
+preferred-citation:
+  type: article
+  title: "AMH: AdaGrad-Momentum Hybrid for Robust Training on Small Coresets"
+  authors:
+    - given-names: Saleh Abdillahi
+      family-names: Saleh
+    - given-names: Sri Advaita
+      family-names: Varakavi
+    - given-names: Umniya Bakari
+      family-names: Maulid
+  year: 2026

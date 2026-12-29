@@ -1,0 +1,10 @@
+dataset,method,lr,selection_note
+bloodmnist,SGD+Momentum,0.01,ResNet-18 100% seed 42; selected by 30-epoch test accuracy; reused for all mini-batch sizes
+bloodmnist,Adam,0.1,ResNet-18 100% seed 42; selected by 30-epoch test accuracy
+bloodmnist,AMH,0.001,ResNet-18 100% seed 42; grid {1e-3;1e-2;1e-1}; selected by 30-epoch test accuracy
+bloodmnist,VanillaGD,0.1,ResNet-18 100% seed 42; selected by 30-epoch test accuracy
+cifar10,SGD+Momentum,0.01,ResNet-18 100% seed 42; selected by 30-epoch test accuracy; reused for all mini-batch sizes
+cifar10,Adam,0.001,ResNet-18 100% seed 42; selected by 30-epoch test accuracy
+cifar10,AMH,0.001,ResNet-18 100% seed 42; grid {1e-3;1e-2;1e-1}; selected by 30-epoch test accuracy
+cifar10,VanillaGD,0.1,ResNet-18 100% seed 42; selected by 30-epoch test accuracy (all grid values near chance)
+eurosat,AMH,0.001,per configuration over {1e-4;5e-4;1e-3} by best validation accuracy (paper: best for most configurations)

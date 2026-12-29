@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data and experiment outputs (regenerable)
+data/
+results/runs/
+results/tables/
+checkpoints/
+*.pt
+*.pth
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

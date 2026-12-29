@@ -1,0 +1,5 @@
+variant,dataset,arch,coreset,test_acc
+Full AMH,eurosat,resnet18,5%,65.07
+w/o Momentum,eurosat,resnet18,5%,61.2
+w/o Adaptive Scaling,eurosat,resnet18,5%,58.7
+w/o Leak (AdaGrad sum accumulator),eurosat,resnet18,5%,60.3
